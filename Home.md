@@ -1,1 +1,1 @@
-Welcome to the hearth wiki!
+Welcome to the Hearth wiki!
