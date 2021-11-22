@@ -1,6 +1,6 @@
 The Checkbox component is used to create a checkbox input with an optional hint and validation status using `aria-invalid`. It must be used in combination with related [Label](Label), [Hint](Hint), and [Error](Error) components.
 
-### Example Usage
+## Example Usage
 
 The following example shows a checkbox which indicates that a user accepts terms of service and which has validation error support with a named [message bag](https://laravel.com/docs/8.x/validation#named-error-bags).
 
