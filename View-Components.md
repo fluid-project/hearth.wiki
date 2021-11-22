@@ -1,1 +1,5 @@
-[Checkbox](Checkbox)
+[Checkbox](Checkbox)  
+[Checkboxes](Checkboxes)  
+[Error](Error)  
+[Hint](Hint)  
+[Label](Label)
