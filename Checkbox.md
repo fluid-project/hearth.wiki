@@ -16,7 +16,7 @@ The following example shows a checkbox which indicates whether or not a user wan
 
 ```blade
 <div class="field">
-  <x-hearth-checkbox name="reduce_motion" required :checked="old('reduce_motion', $user->reduce_motion ?? false)" bag="updateProfileInformation" />
+  <x-hearth-checkbox name="reduce_motion" :checked="old('reduce_motion', $user->reduce_motion ?? false)" bag="updateProfileInformation" />
   <x-hearth-label for="reduce_motion" :value="__('Reduce motion')" hinted />
   <x-hearth-hint for="reduce_motion">{{ __('This preference turns off animation on the website.') }}</x-hearth-hint>
 </div>
